@@ -6,6 +6,14 @@
 
 [![npm](https://img.shields.io/npm/v/social-share-links-generator?style=flat-square&color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/social-share-links-generator)
 [![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![downloads](https://img.shields.io/npm/dm/social-share-links-generator?style=flat-square&color=cb3837&label=downloads%2Fmonth)](https://www.npmjs.com/package/social-share-links-generator)
+[![install size](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fpackagephobia.com%2Fv2%2Fapi.json%3Fp%3Dsocial-share-links-generator&query=%24.install.pretty&label=install%20size&style=flat-square&color=blue)](https://packagephobia.com/result?p=social-share-links-generator)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](package.json)
+[![node](https://img.shields.io/node/v/social-share-links-generator?style=flat-square&color=339933&logo=node.js&logoColor=white)](https://nodejs.org)
+[![CI](https://img.shields.io/github/actions/workflow/status/Tisankan-dev/social-share-links-generator/ci.yml?branch=main&style=flat-square&logo=github&label=ci)](https://github.com/Tisankan-dev/social-share-links-generator/actions)
+[![last commit](https://img.shields.io/github/last-commit/Tisankan-dev/social-share-links-generator?style=flat-square&logo=github&color=orange)](https://github.com/Tisankan-dev/social-share-links-generator/commits/main)
+[![good first issues](https://img.shields.io/github/issues/Tisankan-dev/social-share-links-generator/good%20first%20issue?style=flat-square&color=7057ff&label=good%20first%20issues)](https://github.com/Tisankan-dev/social-share-links-generator/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Tisankan-dev/social-share-links-generator/issues)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](package.json)
 
 </div>
