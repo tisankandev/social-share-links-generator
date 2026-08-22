@@ -1,15 +1,42 @@
 {
   "name": "social-share-links-generator",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "description": "Node.js package for generating social media share links for popular platforms.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["social", "share", "links", "generator", "twitter", "facebook", "linkedin"],
-  "author": "Tisankan",
-  "license": "ISC",
+  "keywords": [
+    "social",
+    "share",
+    "share-links",
+    "twitter",
+    "facebook",
+    "linkedin",
+    "whatsapp",
+    "telegram",
+    "nodejs"
+  ],
+  "author": {
+    "name": "Tisankan Jeyakumar",
+    "email": "hello@tisankan.dev",
+    "url": "https://tisankan.dev"
+  },
+  "license": "MIT",
   "dependencies": {
     "querystring": "^0.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tisankan-dev/social-share-links-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tisankan-dev/social-share-links-generator/issues"
+  },
+  "homepage": "https://github.com/Tisankan-dev/social-share-links-generator#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
 }
