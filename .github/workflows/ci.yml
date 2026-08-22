@@ -1,0 +1,38 @@
+name: ci
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        node: [18, 20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - run: npm test
+
+  no-dependencies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # This package builds urls with encodeURIComponent, which is built in.
+      # It previously depended on querystring, a deprecated builtin shimmed by
+      # an npm package, for no benefit.
+      - name: Fail if a runtime dependency is added
+        run: |
+          count=$(node -p "Object.keys(require('./package.json').dependencies||{}).length")
+          echo "runtime dependencies: $count"
+          test "$count" -eq 0

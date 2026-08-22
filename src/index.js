@@ -1,11 +1,8 @@
+// The published main entry. The previous version pointed at a file that did
+// not exist, and the file it should have pointed at was a demo script that
+// console.logged and exported nothing, so require() of this package failed.
 const SocialShare = require('./social-share');
 
-const socialShare = new SocialShare();
-
-const twitterLink = socialShare.generateTwitterLink('Check out this awesome package!', 'https://example.com');
-const facebookLink = socialShare.generateFacebookLink('https://example.com');
-const linkedinLink = socialShare.generateLinkedInLink('Awesome Package', 'Generate social share links easily!', 'https://example.com');
-
-console.log('Twitter Share Link:', twitterLink);
-console.log('Facebook Share Link:', facebookLink);
-console.log('LinkedIn Share Link:', linkedinLink);
+module.exports = SocialShare;
+module.exports.SocialShare = SocialShare;
+module.exports.default = SocialShare;
