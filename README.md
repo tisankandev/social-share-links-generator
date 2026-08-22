@@ -15,6 +15,7 @@
 [![good first issues](https://img.shields.io/github/issues/Tisankan-dev/social-share-links-generator/good%20first%20issue?style=flat-square&color=7057ff&label=good%20first%20issues)](https://github.com/Tisankan-dev/social-share-links-generator/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square&logo=github)](https://github.com/Tisankan-dev/social-share-links-generator/issues)
 [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square)](package.json)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support%20this%20work-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/tisankanj)
 
 </div>
 
